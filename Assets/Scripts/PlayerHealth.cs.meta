@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: cce35051f3a118540abed1513c5d23fc
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - healthBarImage: {instanceID: 0}
+  - healthFull: {fileID: -6832078442279881449, guid: 9471b9982e3fd044a9ef287c135f49d8, type: 3}
+  - healthHigh: {fileID: 5921323294370533767, guid: e4df58e2628645d43af0449e645b5fbb, type: 3}
+  - healthMedium: {fileID: -5147423991132949138, guid: 356b08da0257f284d977c00be12c677c, type: 3}
+  - healthLow: {fileID: 3622384725455302239, guid: a84f02d816f99da4daca9c5418ec0cef, type: 3}
+  - healthCritical: {fileID: -9198462820180865575, guid: 1c7ab9b802ebe714688d303dab1370a2, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

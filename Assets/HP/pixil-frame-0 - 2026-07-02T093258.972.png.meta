@@ -1,0 +1,1222 @@
+fileFormatVersion: 2
+guid: bd1d01d7cedbab948ad194fd7e2b9068
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2350604778962365226
+    second: pixil-frame-0 - 2026-07-02T093258.972_0
+  - first:
+      213: -3908317804148669131
+    second: pixil-frame-0 - 2026-07-02T093258.972_1
+  - first:
+      213: 1386208064767086012
+    second: pixil-frame-0 - 2026-07-02T093258.972_2
+  - first:
+      213: -5446905549417123674
+    second: pixil-frame-0 - 2026-07-02T093258.972_3
+  - first:
+      213: 8861455687153945426
+    second: pixil-frame-0 - 2026-07-02T093258.972_4
+  - first:
+      213: 3524538048666017492
+    second: pixil-frame-0 - 2026-07-02T093258.972_5
+  - first:
+      213: -1384237747937821861
+    second: pixil-frame-0 - 2026-07-02T093258.972_6
+  - first:
+      213: -1135425433982877357
+    second: pixil-frame-0 - 2026-07-02T093258.972_7
+  - first:
+      213: -8676931567016594984
+    second: pixil-frame-0 - 2026-07-02T093258.972_8
+  - first:
+      213: 4938549477504284135
+    second: pixil-frame-0 - 2026-07-02T093258.972_9
+  - first:
+      213: -4560520383857092130
+    second: pixil-frame-0 - 2026-07-02T093258.972_10
+  - first:
+      213: 3009271950788529179
+    second: pixil-frame-0 - 2026-07-02T093258.972_11
+  - first:
+      213: -5829926043431477222
+    second: pixil-frame-0 - 2026-07-02T093258.972_12
+  - first:
+      213: -3646153470672252761
+    second: pixil-frame-0 - 2026-07-02T093258.972_13
+  - first:
+      213: -659830972382031937
+    second: pixil-frame-0 - 2026-07-02T093258.972_14
+  - first:
+      213: -138937035953464657
+    second: pixil-frame-0 - 2026-07-02T093258.972_15
+  - first:
+      213: 1930682179953639914
+    second: pixil-frame-0 - 2026-07-02T093258.972_16
+  - first:
+      213: 5128214003160017294
+    second: pixil-frame-0 - 2026-07-02T093258.972_17
+  - first:
+      213: -4979153387074298340
+    second: pixil-frame-0 - 2026-07-02T093258.972_18
+  - first:
+      213: 7206499693581665538
+    second: pixil-frame-0 - 2026-07-02T093258.972_19
+  - first:
+      213: 7665830072604661217
+    second: pixil-frame-0 - 2026-07-02T093258.972_20
+  - first:
+      213: 7030560614792172996
+    second: pixil-frame-0 - 2026-07-02T093258.972_21
+  - first:
+      213: 2075143911491358100
+    second: pixil-frame-0 - 2026-07-02T093258.972_22
+  - first:
+      213: -5641222496418935719
+    second: pixil-frame-0 - 2026-07-02T093258.972_23
+  - first:
+      213: -4673070965057010736
+    second: pixil-frame-0 - 2026-07-02T093258.972_24
+  - first:
+      213: -4969380510320184491
+    second: pixil-frame-0 - 2026-07-02T093258.972_25
+  - first:
+      213: -3099536165154458745
+    second: pixil-frame-0 - 2026-07-02T093258.972_26
+  - first:
+      213: -2273177323643218808
+    second: pixil-frame-0 - 2026-07-02T093258.972_27
+  - first:
+      213: 2994321183248752635
+    second: pixil-frame-0 - 2026-07-02T093258.972_28
+  - first:
+      213: 4445361266545470948
+    second: pixil-frame-0 - 2026-07-02T093258.972_29
+  - first:
+      213: -3786050933798717900
+    second: pixil-frame-0 - 2026-07-02T093258.972_30
+  - first:
+      213: 8868728360054665929
+    second: pixil-frame-0 - 2026-07-02T093258.972_31
+  - first:
+      213: 4620978297104477113
+    second: pixil-frame-0 - 2026-07-02T093258.972_32
+  - first:
+      213: 522111609016159546
+    second: pixil-frame-0 - 2026-07-02T093258.972_33
+  - first:
+      213: 8138898917668106368
+    second: pixil-frame-0 - 2026-07-02T093258.972_34
+  - first:
+      213: -2864186082493271091
+    second: pixil-frame-0 - 2026-07-02T093258.972_35
+  - first:
+      213: 3358909422679075946
+    second: pixil-frame-0 - 2026-07-02T093258.972_36
+  - first:
+      213: 8779135854917926149
+    second: pixil-frame-0 - 2026-07-02T093258.972_37
+  - first:
+      213: 2494604240319932900
+    second: pixil-frame-0 - 2026-07-02T093258.972_38
+  - first:
+      213: 3270826227004399089
+    second: pixil-frame-0 - 2026-07-02T093258.972_39
+  - first:
+      213: -9019703668139777782
+    second: pixil-frame-0 - 2026-07-02T093258.972_40
+  - first:
+      213: -7323314354838720570
+    second: pixil-frame-0 - 2026-07-02T093258.972_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_0
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 6959
+        width: 42
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b2369a7960f9020800000000000000
+      internalID: 2350604778962365226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_1
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 7319
+        width: 42
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 535426e0aadd2c9c0800000000000000
+      internalID: -3908317804148669131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_2
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 6839
+        width: 42
+        height: 682
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd4935f3eccc3310800000000000000
+      internalID: 1386208064767086012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_3
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 7079
+        width: 42
+        height: 442
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a073e10344b864b0800000000000000
+      internalID: -5446905549417123674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_4
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 7039
+        width: 42
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b0da95ff63afa70800000000000000
+      internalID: 8861455687153945426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_5
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 6439
+        width: 42
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de16147eaca9e030800000000000000
+      internalID: 3524538048666017492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_6
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 6239
+        width: 42
+        height: 762
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5bba7d2a133acce0800000000000000
+      internalID: -1384237747937821861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_7
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 6479
+        width: 42
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351c18265982e30f0800000000000000
+      internalID: -1135425433982877357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_8
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 6559
+        width: 42
+        height: 442
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d13a9f46b8559780800000000000000
+      internalID: -8676931567016594984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_9
+      rect:
+        serializedVersion: 2
+        x: 1799
+        y: 5919
+        width: 42
+        height: 722
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e575509590498440800000000000000
+      internalID: 4938549477504284135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_10
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 6079
+        width: 42
+        height: 402
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed91541afd6c5b0c0800000000000000
+      internalID: -4560520383857092130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_11
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 5519
+        width: 42
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c0c4b35e413c920800000000000000
+      internalID: 3009271950788529179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_12
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 6159
+        width: 42
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10e77ad621f71fa0800000000000000
+      internalID: -5829926043431477222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_13
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 5519
+        width: 42
+        height: 442
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a0d5009cb2466dc0800000000000000
+      internalID: -3646153470672252761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_14
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 5719
+        width: 42
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf4e5ff93fc7d6f0800000000000000
+      internalID: -659830972382031937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_15
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 5599
+        width: 42
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa19dd7085621ef0800000000000000
+      internalID: -138937035953464657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_16
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 4959
+        width: 42
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae14056a6392bca10800000000000000
+      internalID: 1930682179953639914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_17
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 4599
+        width: 42
+        height: 922
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89698627731b2740800000000000000
+      internalID: 5128214003160017294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_18
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 4759
+        width: 42
+        height: 762
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ed049006e76eab0800000000000000
+      internalID: -4979153387074298340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_19
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 5239
+        width: 42
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20585e52a41a20460800000000000000
+      internalID: 7206499693581665538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_20
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 4479
+        width: 42
+        height: 562
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e59b12f5df726a60800000000000000
+      internalID: 7665830072604661217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_21
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 4919
+        width: 42
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c51a8031a1919160800000000000000
+      internalID: 7030560614792172996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_22
+      rect:
+        serializedVersion: 2
+        x: 1759
+        y: 4639
+        width: 42
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49dc14694646ccc10800000000000000
+      internalID: 2075143911491358100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_23
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 4039
+        width: 42
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95cc10a270a56b1b0800000000000000
+      internalID: -5641222496418935719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_24
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 4079
+        width: 42
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3c59d57bae52fb0800000000000000
+      internalID: -4673070965057010736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_25
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 3919
+        width: 42
+        height: 762
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553bd9831c6390bb0800000000000000
+      internalID: -4969380510320184491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_26
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 4319
+        width: 42
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 783fd73a74c3cf4d0800000000000000
+      internalID: -3099536165154458745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_27
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 3799
+        width: 42
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884d5c8944d0470e0800000000000000
+      internalID: -2273177323643218808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_28
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 3679
+        width: 42
+        height: 602
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff18f66047fd8920800000000000000
+      internalID: 2994321183248752635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_29
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 3639
+        width: 42
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed29b6f48811bd30800000000000000
+      internalID: 4445361266545470948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_30
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 3599
+        width: 42
+        height: 682
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436346d2cbe357bc0800000000000000
+      internalID: -3786050933798717900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_31
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 3879
+        width: 42
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2bd76747d041b70800000000000000
+      internalID: 8868728360054665929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_32
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 3439
+        width: 42
+        height: 402
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bba3b93743012040800000000000000
+      internalID: 4620978297104477113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_33
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 3199
+        width: 42
+        height: 602
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d048cfdb9ee3700800000000000000
+      internalID: 522111609016159546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_34
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 3319
+        width: 42
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0803b62a17d23f070800000000000000
+      internalID: 8138898917668106368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_35
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 3279
+        width: 42
+        height: 402
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3fe5edeed5048d0800000000000000
+      internalID: -2864186082493271091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_36
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 2959
+        width: 42
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6caf7bd25e3d9e20800000000000000
+      internalID: 3358909422679075946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_37
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 2799
+        width: 42
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d3743db81c5d970800000000000000
+      internalID: 8779135854917926149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_38
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 2879
+        width: 42
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9e37fe65d9e9220800000000000000
+      internalID: 2494604240319932900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_39
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 2999
+        width: 42
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fdd0a6bf1f446d20800000000000000
+      internalID: 3270826227004399089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_40
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 2639
+        width: 42
+        height: 602
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01ad316d4393d280800000000000000
+      internalID: -9019703668139777782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixil-frame-0 - 2026-07-02T093258.972_41
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 2439
+        width: 42
+        height: 522
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfa155156c5e5a90800000000000000
+      internalID: -7323314354838720570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pixil-frame-0 - 2026-07-02T093258.972_0: 2350604778962365226
+      pixil-frame-0 - 2026-07-02T093258.972_1: -3908317804148669131
+      pixil-frame-0 - 2026-07-02T093258.972_10: -4560520383857092130
+      pixil-frame-0 - 2026-07-02T093258.972_11: 3009271950788529179
+      pixil-frame-0 - 2026-07-02T093258.972_12: -5829926043431477222
+      pixil-frame-0 - 2026-07-02T093258.972_13: -3646153470672252761
+      pixil-frame-0 - 2026-07-02T093258.972_14: -659830972382031937
+      pixil-frame-0 - 2026-07-02T093258.972_15: -138937035953464657
+      pixil-frame-0 - 2026-07-02T093258.972_16: 1930682179953639914
+      pixil-frame-0 - 2026-07-02T093258.972_17: 5128214003160017294
+      pixil-frame-0 - 2026-07-02T093258.972_18: -4979153387074298340
+      pixil-frame-0 - 2026-07-02T093258.972_19: 7206499693581665538
+      pixil-frame-0 - 2026-07-02T093258.972_2: 1386208064767086012
+      pixil-frame-0 - 2026-07-02T093258.972_20: 7665830072604661217
+      pixil-frame-0 - 2026-07-02T093258.972_21: 7030560614792172996
+      pixil-frame-0 - 2026-07-02T093258.972_22: 2075143911491358100
+      pixil-frame-0 - 2026-07-02T093258.972_23: -5641222496418935719
+      pixil-frame-0 - 2026-07-02T093258.972_24: -4673070965057010736
+      pixil-frame-0 - 2026-07-02T093258.972_25: -4969380510320184491
+      pixil-frame-0 - 2026-07-02T093258.972_26: -3099536165154458745
+      pixil-frame-0 - 2026-07-02T093258.972_27: -2273177323643218808
+      pixil-frame-0 - 2026-07-02T093258.972_28: 2994321183248752635
+      pixil-frame-0 - 2026-07-02T093258.972_29: 4445361266545470948
+      pixil-frame-0 - 2026-07-02T093258.972_3: -5446905549417123674
+      pixil-frame-0 - 2026-07-02T093258.972_30: -3786050933798717900
+      pixil-frame-0 - 2026-07-02T093258.972_31: 8868728360054665929
+      pixil-frame-0 - 2026-07-02T093258.972_32: 4620978297104477113
+      pixil-frame-0 - 2026-07-02T093258.972_33: 522111609016159546
+      pixil-frame-0 - 2026-07-02T093258.972_34: 8138898917668106368
+      pixil-frame-0 - 2026-07-02T093258.972_35: -2864186082493271091
+      pixil-frame-0 - 2026-07-02T093258.972_36: 3358909422679075946
+      pixil-frame-0 - 2026-07-02T093258.972_37: 8779135854917926149
+      pixil-frame-0 - 2026-07-02T093258.972_38: 2494604240319932900
+      pixil-frame-0 - 2026-07-02T093258.972_39: 3270826227004399089
+      pixil-frame-0 - 2026-07-02T093258.972_4: 8861455687153945426
+      pixil-frame-0 - 2026-07-02T093258.972_40: -9019703668139777782
+      pixil-frame-0 - 2026-07-02T093258.972_41: -7323314354838720570
+      pixil-frame-0 - 2026-07-02T093258.972_5: 3524538048666017492
+      pixil-frame-0 - 2026-07-02T093258.972_6: -1384237747937821861
+      pixil-frame-0 - 2026-07-02T093258.972_7: -1135425433982877357
+      pixil-frame-0 - 2026-07-02T093258.972_8: -8676931567016594984
+      pixil-frame-0 - 2026-07-02T093258.972_9: 4938549477504284135
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

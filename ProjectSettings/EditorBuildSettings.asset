@@ -5,24 +5,24 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
-    path: Assets/Scenes/New_level2.unity
-    guid: f64038d74e11c644b8ff2aada4ab2346
+    path: Assets/Scenes/New_level0.unity
+    guid: b878462ef3194314fb419fea0222f31f
   - enabled: 1
     path: Assets/Scenes/New_level.unity
     guid: 19ea5d98d81aec544aec9b767ba3fadb
+  - enabled: 1
+    path: Assets/Scenes/New_level2.unity
+    guid: f64038d74e11c644b8ff2aada4ab2346
   - enabled: 1
     path: Assets/Scenes/New_level3.unity
     guid: 1e82163fb0f980145bec4c32bd4a185a
   - enabled: 1
     path: Assets/Scenes/New_level4.unity
     guid: 4cc77c64fb3ae8a40935780f6207a969
-  - enabled: 1
-    path: Assets/Scenes/New_level0.unity
-    guid: b878462ef3194314fb419fea0222f31f
   - enabled: 1
     path: Assets/Scenes/New_level5.unity
     guid: 27bba3bfd7350ee4ea14924a2fde0006
